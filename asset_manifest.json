@@ -1,0 +1,704 @@
+[
+  {
+    "path": "01_logos/horizontal_ivory.png",
+    "bytes": 58961,
+    "sha256": "19ed0d4ccddcc992a0b02af57c6f0820f40a73a61661d643e3bab2e74436358c",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_ivory.svg",
+    "bytes": 16144,
+    "sha256": "bfafe687404a1c2931ffe57cf95a11264d90a75cea8b298e100e41e76039129e"
+  },
+  {
+    "path": "01_logos/horizontal_mono_ivory.png",
+    "bytes": 48273,
+    "sha256": "4242ac1cd873f2d5368683627e6a2ebc730cd822d2657654ed2ada2f0944535a",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_mono_ivory.svg",
+    "bytes": 15552,
+    "sha256": "0b34722ff4c86023e76f4f6173f7959f8b599d57a8532f4de191bffd26cb2493"
+  },
+  {
+    "path": "01_logos/horizontal_mono_navy.png",
+    "bytes": 49431,
+    "sha256": "6090aa0c73201e018431bc4271d2b1ac33a3bfb3dbc32e1939f13f120aea999d",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_mono_navy.svg",
+    "bytes": 15552,
+    "sha256": "b13ad3332b17f9832854a0b842f3926ca7c1c0f0e6e0e3529baa19a81e3dadc2"
+  },
+  {
+    "path": "01_logos/horizontal_navy.png",
+    "bytes": 59652,
+    "sha256": "7749aa72e9869edeb0fbd7ced28a144fe507991d2f30a99ac304d6e217c4c96a",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_navy.svg",
+    "bytes": 16144,
+    "sha256": "7c01f0d19f4f54fadca61b10aa91841fb3d9d10cbf7551814dee052b6d1958c2"
+  },
+  {
+    "path": "01_logos/horizontal_no_tagline_for_dark.png",
+    "bytes": 49524,
+    "sha256": "4f02fe4a352aaa0b1f57e565f1b605c17b2f61041f6b20e9012ec6d22d6a85c1",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_no_tagline_for_dark.svg",
+    "bytes": 10690,
+    "sha256": "c04802a0411dc42e281121e5283a00fcbb1dcd107ae527b8714d229f2f3c6684"
+  },
+  {
+    "path": "01_logos/horizontal_no_tagline_for_light.png",
+    "bytes": 50223,
+    "sha256": "b15a6ee54ed5f566754f6dbe683fdabfb8722b6961414b9917f92d7dd7b503dc",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_no_tagline_for_light.svg",
+    "bytes": 10690,
+    "sha256": "fa4782dfabd0bc4d5965d2acf9b8bd585a22f654b3810530cef2e662484f7027"
+  },
+  {
+    "path": "01_logos/horizontal_tile_transparent_for_dark.png",
+    "bytes": 66146,
+    "sha256": "07506a575b42a0823080e92e0d7e3289780adaefc986330f198e5c952eb8c41e",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_tile_transparent_for_dark.svg",
+    "bytes": 19292,
+    "sha256": "ee321b134ef370d2d53e1b149cee3e62605d8583db2d43894df6779eb383c112"
+  },
+  {
+    "path": "01_logos/horizontal_tile_transparent_for_light.png",
+    "bytes": 67383,
+    "sha256": "56af5036b105cb3cb0481c06ebd719cf0555d4a01fa0c5369c1aed8a531f8f5c",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_tile_transparent_for_light.svg",
+    "bytes": 19292,
+    "sha256": "95884e595d04b7a9e48966b0a5a0ad2c2477ae275f160028876b7a712dc67bd8"
+  },
+  {
+    "path": "01_logos/horizontal_transparent_for_dark.png",
+    "bytes": 63208,
+    "sha256": "7d7ea01f1f0e90716d10541fcfe02229163f2634908125707d56e284a3540d37",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_transparent_for_dark.svg",
+    "bytes": 16076,
+    "sha256": "2f388918cfe261c95a83222e3bd1216b597fcd6b812fa8a5537f325792a9d588"
+  },
+  {
+    "path": "01_logos/horizontal_transparent_for_light.png",
+    "bytes": 64253,
+    "sha256": "dd6507bc284cce5f4b71da01f9e5a43a810f5d6d58b55f69fe2e2c98d8a85e2f",
+    "width": 1800,
+    "height": 430,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/horizontal_transparent_for_light.svg",
+    "bytes": 16076,
+    "sha256": "f6ab57dc3f81881708225da2f1074714782c24e1df645d5ef0758b8b1b469a7a"
+  },
+  {
+    "path": "01_logos/stacked_ivory.png",
+    "bytes": 67792,
+    "sha256": "88183f4636fb7147a957b757e7e12703fdd863906dc95df1f93f6096c441249a",
+    "width": 1200,
+    "height": 1050,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/stacked_ivory.svg",
+    "bytes": 16062,
+    "sha256": "4dcb33c1b287642552b7feedc23ce9542444619ad44706eb7ebaf3cd4dcd025d"
+  },
+  {
+    "path": "01_logos/stacked_navy.png",
+    "bytes": 70466,
+    "sha256": "970633af6fc49756696641b474fb2a1827451ec2c347eea284a1cff02b82e78e",
+    "width": 1200,
+    "height": 1050,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/stacked_navy.svg",
+    "bytes": 16062,
+    "sha256": "542fbb34c4a41356214fb2116837437591872ed7eef78427ea5c4e90a1dd90ea"
+  },
+  {
+    "path": "01_logos/stacked_transparent_for_dark.png",
+    "bytes": 79249,
+    "sha256": "e8f5c155476d4d8eb6ff408c1f48b8fc32d53a05ab1f32866c31fb44ba278cf3",
+    "width": 1200,
+    "height": 1050,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/stacked_transparent_for_dark.svg",
+    "bytes": 15993,
+    "sha256": "27c5c7357766f19424cc08d090a58fb3e4033cb26dd863d054f1ef9a72b9d0cb"
+  },
+  {
+    "path": "01_logos/stacked_transparent_for_light.png",
+    "bytes": 80311,
+    "sha256": "be153c682b7d5fd8fb04365259edd3dd444404911c24851e80be680621f3ba4c",
+    "width": 1200,
+    "height": 1050,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/stacked_transparent_for_light.svg",
+    "bytes": 15993,
+    "sha256": "a83bd17dd68f224b80d85a2f7f31025acd6576a89d97a2e3130ad5ee9bbfe787"
+  },
+  {
+    "path": "01_logos/symbol_mono_ivory.png",
+    "bytes": 26395,
+    "sha256": "881c65bad71bd6b4e26bb64cf0ecf3d81603edae8d1c37976053de16de24f5db",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/symbol_mono_ivory.svg",
+    "bytes": 3459,
+    "sha256": "d01254cc3518718f6fca1588d2f68fde0c862bfe86c7a4100c3a3e61f89e02cd"
+  },
+  {
+    "path": "01_logos/symbol_mono_navy.png",
+    "bytes": 26957,
+    "sha256": "e74b76afeba4f654894313354c396e2a20c0aa0edbe3dd916df1ce75739cb97e",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/symbol_mono_navy.svg",
+    "bytes": 3459,
+    "sha256": "6d11df22ec468470263e0342ed8e22bfcbf1d8ba825f64824066c25c15b0b6bb"
+  },
+  {
+    "path": "01_logos/symbol_transparent.png",
+    "bytes": 64284,
+    "sha256": "2b49b649c8dccee3370189110c860a20b605136e3153caa2092bef6606a14cce",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/symbol_transparent.svg",
+    "bytes": 3983,
+    "sha256": "d3d6ec7644cd68ea6ec3ba81e7dd8e7ab498f592345298b9bec00329b49e1e16"
+  },
+  {
+    "path": "01_logos/symbol_white_tile.png",
+    "bytes": 88288,
+    "sha256": "2c09a8088aec95e3ab67e04f19aaa900a4f627056c54da5d0b22c8eb7d030008",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/symbol_white_tile.svg",
+    "bytes": 7295,
+    "sha256": "a3853b590927c53d4f999762e66cff7cc6d391d9a192ec573d156e212e219a1f"
+  },
+  {
+    "path": "01_logos/wordmark_transparent_for_dark.png",
+    "bytes": 29959,
+    "sha256": "47154ddec748da07e6ef37c997699803ec54ac1ce7e709b667fcfeac4654a2a2",
+    "width": 1500,
+    "height": 340,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/wordmark_transparent_for_dark.svg",
+    "bytes": 15307,
+    "sha256": "f37b222710dc208c5fd5a569ce75abe69f726bd46b1fbbd9a8fc510a766bc2c1"
+  },
+  {
+    "path": "01_logos/wordmark_transparent_for_light.png",
+    "bytes": 30731,
+    "sha256": "aa1cb6441cca90283ffa2536418a83398832f4d6d7a1cad01aba07fe49f14cf5",
+    "width": 1500,
+    "height": 340,
+    "frames": 1
+  },
+  {
+    "path": "01_logos/wordmark_transparent_for_light.svg",
+    "bytes": 15307,
+    "sha256": "c154d2c20e1ea3760ae99a9bbce99a67aa8d9e5227fdfbddd656ef2b2a7bb5de"
+  },
+  {
+    "path": "02_app_icons/android_adaptive_background_1080.png",
+    "bytes": 72300,
+    "sha256": "7f0eab5035d5c790e6f1f84a804d66dfeb3cfbf3d3c2282373cd35aa019de78f",
+    "width": 1080,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/android_adaptive_background_1080.svg",
+    "bytes": 3936,
+    "sha256": "17547f5b052549dacff79cffef361b72caa4ed4ded8cbc75897778db82221733"
+  },
+  {
+    "path": "02_app_icons/android_adaptive_foreground_1080.png",
+    "bytes": 44228,
+    "sha256": "cf4167e6f00373602f83614005add651912b3347070093ddca50468444304d2f",
+    "width": 1080,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/android_adaptive_foreground_1080.svg",
+    "bytes": 4066,
+    "sha256": "de90bb044ca145d567215c29620915e03d70f62d7e2af5314051a424bc5f5fef"
+  },
+  {
+    "path": "02_app_icons/app_icon_dark.png",
+    "bytes": 61555,
+    "sha256": "01a58ccb614d6cd934462a521e99f177a77156d21de72944a1e30dd51648ee30",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/app_icon_dark.svg",
+    "bytes": 4059,
+    "sha256": "70e1a0b048bf878d967c9dc092fc05cff28e69853a3ac55f0534ffc27caa66fb"
+  },
+  {
+    "path": "02_app_icons/app_icon_light.png",
+    "bytes": 53699,
+    "sha256": "95bec9c045f52275e6a403f35fbd175c6f73c215994fbf9b92f019e59e3acca9",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/app_icon_light.svg",
+    "bytes": 4060,
+    "sha256": "a156502d683b814a4cbc9456a135a2f494202305e3f6e05c5de550e029e0c40a"
+  },
+  {
+    "path": "02_app_icons/app_icon_master.png",
+    "bytes": 95749,
+    "sha256": "51d0eafe70de04177ce9883b39c86aad001671a2d64678cae4292e6a34269f4c",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/app_icon_master.svg",
+    "bytes": 7929,
+    "sha256": "afd555285aff4acb5fbf5879f25d45a4bb5cbd66ff2b2e07b16e3276be6f8018"
+  },
+  {
+    "path": "02_app_icons/google_play_512.png",
+    "bytes": 61944,
+    "sha256": "bb00b13cfec78258e93f3285be7fe982f7c986f53092c2f265c4e34712ac2fd1",
+    "width": 512,
+    "height": 512,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/icon_background.png",
+    "bytes": 68827,
+    "sha256": "db334207ed443499f1e36bca72aa738121b0bba6e73e14764637b14c4dedd3df",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/icon_background.svg",
+    "bytes": 3938,
+    "sha256": "765947ae5ce22f0c98a7ae9e44641156802b22a4e3469b0f7cc4bc6171960d28"
+  },
+  {
+    "path": "02_app_icons/icon_foreground.png",
+    "bytes": 65374,
+    "sha256": "c9f26575e60cea32ba66ce605012d6e089cca7be971ed8045ff42f29af7e0880",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "02_app_icons/icon_foreground.svg",
+    "bytes": 7290,
+    "sha256": "a4130bebbbf0e11d3b880994d33a3218d58dd4fee54e105b19656ec7b3e0bb6c"
+  },
+  {
+    "path": "02_app_icons/ios_app_store_1024.png",
+    "bytes": 95749,
+    "sha256": "51d0eafe70de04177ce9883b39c86aad001671a2d64678cae4292e6a34269f4c",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "03_social/facebook_cover_1640x720.png",
+    "bytes": 1122145,
+    "sha256": "6821d9f1b468371358c58ef8fae929645d6fe5a617ef44595cccae4845d50c76",
+    "width": 1640,
+    "height": 720,
+    "frames": 1
+  },
+  {
+    "path": "03_social/facebook_cover_1702x630.png",
+    "bytes": 974949,
+    "sha256": "db348d0a070bcf9312a81b2eb9676bc56f564b1451aa9e8f2a9d73bfcb1ef5da",
+    "width": 1702,
+    "height": 630,
+    "frames": 1
+  },
+  {
+    "path": "03_social/facebook_cover_851x315_upload.jpg",
+    "bytes": 80119,
+    "sha256": "40ac73b0f07b9aca9fe1c0fe163e6cc08184e4171bcd10b47112f8c751c32be6",
+    "width": 851,
+    "height": 315,
+    "frames": 1
+  },
+  {
+    "path": "03_social/facebook_profile_1024.png",
+    "bytes": 95749,
+    "sha256": "51d0eafe70de04177ce9883b39c86aad001671a2d64678cae4292e6a34269f4c",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "03_social/instagram_profile_1080.png",
+    "bytes": 147926,
+    "sha256": "6f6a433b7cc67958912c02022072eec4c9b840a3233b693e9500f749404b2895",
+    "width": 1080,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "03_social/instagram_profile_320.png",
+    "bytes": 31926,
+    "sha256": "bfd238b3057b7d0396afa89fd660dfe924f0a8e2ffe6ccebd07f3b4f2acf55a8",
+    "width": 320,
+    "height": 320,
+    "frames": 1
+  },
+  {
+    "path": "03_social/profile_dark_800.png",
+    "bytes": 71785,
+    "sha256": "83cff583a09a18f45ce79e16aa9845d17a4385a38104fe901a845a468495495e",
+    "width": 800,
+    "height": 800,
+    "frames": 1
+  },
+  {
+    "path": "03_social/youtube_banner_2560x1440.png",
+    "bytes": 2718682,
+    "sha256": "163c6b5e1c44b3342271d7930bf3d7f7aff045da9d0d6cf3d735e020adf4871b",
+    "width": 2560,
+    "height": 1440,
+    "frames": 1
+  },
+  {
+    "path": "03_social/youtube_profile_800.png",
+    "bytes": 105722,
+    "sha256": "b13b21a081a0ea94ea35f3ba667012df06d25fd106de77606b7bf53557391d3e",
+    "width": 800,
+    "height": 800,
+    "frames": 1
+  },
+  {
+    "path": "03_social/youtube_watermark_150.png",
+    "bytes": 7164,
+    "sha256": "d2a4e0cc4bc1c41b4f1f5dc44bc0fa7ca119f6d290a95932adc5f4095a9097b6",
+    "width": 150,
+    "height": 150,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/facebook_cover_1640x720_background.png",
+    "bytes": 1127086,
+    "sha256": "0987e420861f11c5da9e648d501127a67e4c08b60b171f3ce57cc7513665e54d",
+    "width": 1640,
+    "height": 720,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/facebook_cover_1702x630_background.png",
+    "bytes": 981295,
+    "sha256": "ff1da4d003c6f94bcf5dc402ee57c5dd2dc67872f8009596366ed8f5eea1c865",
+    "width": 1702,
+    "height": 630,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/faceted_icon_background.png",
+    "bytes": 68827,
+    "sha256": "db334207ed443499f1e36bca72aa738121b0bba6e73e14764637b14c4dedd3df",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/faceted_icon_background.svg",
+    "bytes": 3938,
+    "sha256": "765947ae5ce22f0c98a7ae9e44641156802b22a4e3469b0f7cc4bc6171960d28"
+  },
+  {
+    "path": "04_backgrounds/navy_teal_gradient.png",
+    "bytes": 109922,
+    "sha256": "79962948f68fea80532377ab4d5bae75e62c249d7aebcfff210257d5eb1843ab",
+    "width": 2560,
+    "height": 1440,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/navy_teal_gradient.svg",
+    "bytes": 3372,
+    "sha256": "1b355fc7ea46b9ed183e12017236668c6a6c68e189160067544168da2170ae0d"
+  },
+  {
+    "path": "04_backgrounds/paper_background_1080x1080.png",
+    "bytes": 1121949,
+    "sha256": "17d6a5d97dd7ec17215d0f466a112fac9df0e223b040d14d7c21bfb8dbb93f90",
+    "width": 1080,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/paper_background_1080x1920.png",
+    "bytes": 1635879,
+    "sha256": "1c2482e182e016b579fd8f3140426fb71014921239a3f22cd0fafae88503bc80",
+    "width": 1080,
+    "height": 1920,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/paper_background_1920x1080.png",
+    "bytes": 1860634,
+    "sha256": "ae863fb3bd29819575b31671404dd3acc28804db694fb481bf24af7cdb772ac4",
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "04_backgrounds/youtube_banner_2560x1440_background.png",
+    "bytes": 2724059,
+    "sha256": "09e5e0ef780c7b7c72c49cf39704d357dc9f8099b15f31c6d14c89d42c3995e6",
+    "width": 2560,
+    "height": 1440,
+    "frames": 1
+  },
+  {
+    "path": "05_motion/PLAY_ANIMATIONS.html",
+    "bytes": 2552,
+    "sha256": "cb69ea3a1a552770755749fece24e575fab271ac46766749ed76f1fd8450438f"
+  },
+  {
+    "path": "05_motion/app_icon_assembly.svg",
+    "bytes": 11615,
+    "sha256": "96690a382b86e0d28a23cf6260a5f3466744d340080ed2503bd76da11842161c"
+  },
+  {
+    "path": "05_motion/brand_sting_1920x1080.svg",
+    "bytes": 727854,
+    "sha256": "cfa363f7d4c00f14451dc6b8a4fa41a54ca15b0ea1b8b66ffb8fefeb843daf76"
+  },
+  {
+    "path": "05_motion/brand_sting_preview.gif",
+    "bytes": 4612155,
+    "sha256": "5d220883b1398c325e40b750a7c59286de52cdbc1bc3de4c1d5c425957d4e677",
+    "width": 768,
+    "height": 432,
+    "frames": 31
+  },
+  {
+    "path": "05_motion/brand_sting_preview_768x432.mp4",
+    "bytes": 90350,
+    "sha256": "96700c01c70f719bf92f2d5acac2952067d54fe52b7d0dfdb8c7b61dc29b7996"
+  },
+  {
+    "path": "05_motion/logo_path_tile_zoom_for_dark.svg",
+    "bytes": 23035,
+    "sha256": "48fe716ef06e60fb7bc9d6c2ff6943f14fa7d01ee01e3a4e686b1187aa3f9f17"
+  },
+  {
+    "path": "05_motion/logo_path_tile_zoom_for_light.svg",
+    "bytes": 23035,
+    "sha256": "d4a3652b465611f9c60e87123d3214f4977edba33554ee0026134343dc5f0516"
+  },
+  {
+    "path": "05_motion/symbol_path_reveal.svg",
+    "bytes": 7591,
+    "sha256": "6e6a7d40bf46e158005590311606ec838794ab26743652415d480656236f374d"
+  },
+  {
+    "path": "05_motion/symbol_tile_reveal.svg",
+    "bytes": 6947,
+    "sha256": "11694b8512b5615040cf0ec2a3fb0108618712ac92578ed763bc40e52478c17c"
+  },
+  {
+    "path": "05_motion/symbol_zoom_reveal.svg",
+    "bytes": 6881,
+    "sha256": "e9bdfbb0fb2b7bbd6ba2ae1391348762cb57e8d544d84577d3e76fb1065ded6d"
+  },
+  {
+    "path": "06_web/favicon.ico",
+    "bytes": 37073,
+    "sha256": "aa3b54d05c8fa0c56917813febc7ab18280283e3637823ff4d4b4d426e178df7",
+    "width": 256,
+    "height": 256,
+    "frames": 1
+  },
+  {
+    "path": "06_web/favicon.svg",
+    "bytes": 4046,
+    "sha256": "af994649f9b9fcb6de95ecc3bce5f289856563874e0a9b2094ef5fdea869f135"
+  },
+  {
+    "path": "06_web/favicon_16.png",
+    "bytes": 521,
+    "sha256": "b582b32b57c139210a41afdebf5439e8c61201f41b69a14fb8d5b17c4cce9c80",
+    "width": 16,
+    "height": 16,
+    "frames": 1
+  },
+  {
+    "path": "06_web/favicon_192.png",
+    "bytes": 10304,
+    "sha256": "57e09ca541e3c7803fc453b05aa3a23f123d641dd96924d40ef424e9ebe93746",
+    "width": 192,
+    "height": 192,
+    "frames": 1
+  },
+  {
+    "path": "06_web/favicon_32.png",
+    "bytes": 1179,
+    "sha256": "a6c501f320f0937e726b6ea4c4a2fc57c246f6930c7034c7361421063d6fe456",
+    "width": 32,
+    "height": 32,
+    "frames": 1
+  },
+  {
+    "path": "06_web/favicon_48.png",
+    "bytes": 1951,
+    "sha256": "d79121e95f5465312261e060a55a1a434351dd96cb41ae2f0419814498a6657e",
+    "width": 48,
+    "height": 48,
+    "frames": 1
+  },
+  {
+    "path": "06_web/favicon_512.png",
+    "bytes": 31587,
+    "sha256": "20c4d3e61b74b3130b023761895a82a2202e439198e42c99d6199da5d84216db",
+    "width": 512,
+    "height": 512,
+    "frames": 1
+  },
+  {
+    "path": "07_preview/actual_brand_kit_preview.jpg",
+    "bytes": 608426,
+    "sha256": "79edf2cdf9a29ab8f0a7ac5f0b2a16b6789880e0496db741218d952adeec1ee1",
+    "width": 1800,
+    "height": 1780,
+    "frames": 1
+  },
+  {
+    "path": "07_preview/facebook_mobile_crop_approx_NOT_FOR_UPLOAD.png",
+    "bytes": 520748,
+    "sha256": "e07bfebe37fd97a83f65ceebd7e3e8e7ef73070102b8d2d9307f949262fdcceb",
+    "width": 1120,
+    "height": 630,
+    "frames": 1
+  },
+  {
+    "path": "07_preview/motion_storyboard.jpg",
+    "bytes": 268468,
+    "sha256": "0fd8e583e9bc10ad5e9f260fffca2ba071ea2d3fba7aaa760074ac5b7a8cd88d",
+    "width": 1536,
+    "height": 1395,
+    "frames": 1
+  },
+  {
+    "path": "07_preview/youtube_mobile_safe_crop_1544x422.png",
+    "bytes": 400772,
+    "sha256": "59db4d6f0efb62a339495c37d87a5f36b02a59b5b665c9ed8707f6f1d9ec05af",
+    "width": 1544,
+    "height": 422,
+    "frames": 1
+  },
+  {
+    "path": "07_preview/youtube_safe_area_guide_NOT_FOR_UPLOAD.png",
+    "bytes": 2886059,
+    "sha256": "e86d7c45ed12a15063e221404935d163ddc8e930be4a986641f4fa11cdebe930",
+    "width": 2560,
+    "height": 1440,
+    "frames": 1
+  },
+  {
+    "path": "08_editable/facebook_cover_1640x720_composition.svg",
+    "bytes": 19566,
+    "sha256": "787cbdc8e1254351d73731de8b8a34fb37d45ec5eb26a130b11e1f4451c53fe1"
+  },
+  {
+    "path": "08_editable/facebook_cover_1702x630_composition.svg",
+    "bytes": 19566,
+    "sha256": "e8580957ca2ce3991b5fd4e422eac3f8fc6e5d0f7fdb8c076e87a163870d97e0"
+  },
+  {
+    "path": "08_editable/live_sora_wordmark_for_dark_requires_font.svg",
+    "bytes": 4366,
+    "sha256": "7155c2bb6f285849dcdfe99220d5196e17ed3db09f56f586bd1b565084fa5dab"
+  },
+  {
+    "path": "08_editable/live_sora_wordmark_for_light_requires_font.svg",
+    "bytes": 4366,
+    "sha256": "b6757264a2d9060c4f6eb480676bb73076a4d180b95b2fbdc6413212e3047bd0"
+  },
+  {
+    "path": "08_editable/youtube_banner_2560x1440_composition.svg",
+    "bytes": 19571,
+    "sha256": "2fc5866045e3931861503a7e790e9112b466a2104e9199e48b5aae42c905b415"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4812,
+    "sha256": "10333cda488535f4fcf4b767332a2d65a5152ca7bf6f5a08909dbce9ec05a4c2"
+  },
+  {
+    "path": "brand_colours.json",
+    "bytes": 352,
+    "sha256": "fd763434f64019d3e7f8c41f03229896d32adf7783b555f8f80c210f18291e54"
+  }
+]
